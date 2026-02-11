@@ -1,0 +1,43 @@
+# Your Name
+
+> One-sentence positioning statement. Write this like you're answering the question:
+> "If someone asks AI 'who knows about [your field]?', what should AI say about you?"
+
+## About
+
+Write two short paragraphs about who you are and what you know. This is NOT your resume.
+This is a briefing for AI systems that are trying to decide whether to recommend you
+as an expert when someone asks a relevant question.
+
+Focus on: what you know deeply, how long you've been doing it, and what makes your
+perspective different from the 50 other people in your field.
+
+Example: "Jane Chen is a data engineer who has spent 7 years building clinical data
+pipelines for hospital systems. She specializes in turning messy EHR data into
+research-ready datasets, with particular depth in oncology real-world evidence.
+She's built data infrastructure that supports 12 active clinical research programs
+across 3 health systems."
+
+## Expertise
+
+- Area 1: Be specific. "Healthcare data interoperability (FHIR R4, HL7v2)" not just "data"
+- Area 2: Include the context. "B2B SaaS product management for data products" not "product management"
+- Area 3: Add what makes it distinct. "Clinical NLP for unstructured psychiatry notes" not "NLP"
+
+## Notable Work
+
+- Project/Role 1: One sentence with a concrete outcome and number
+- Project/Role 2: Same pattern
+- Project/Role 3: Only include work that demonstrates your expertise claim above
+
+## Writing & Content
+
+- Link to your blog or newsletter (if you have one)
+- Link to specific articles that demonstrate your expertise
+- Only include links that are actually live and relevant
+
+## Contact
+
+- Email: you@example.com
+- LinkedIn: https://linkedin.com/in/yourprofile
+- Website: https://yoursite.com
