@@ -73,4 +73,10 @@ You can use AI to build your AI presence. Ask Claude or ChatGPT to help you fill
 
 ---
 
+## License
+
+MIT — fork it, copy it, remix it. That's the point. See [LICENSE](LICENSE).
+
+---
+
 Created by [Kevin Holland](https://kevintholland.com). Built in an afternoon.
