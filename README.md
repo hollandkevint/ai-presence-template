@@ -42,7 +42,23 @@ Go to your repo → Settings → Pages → Source: Deploy from branch → Branch
 
 Your site goes live at `https://yourusername.github.io` within a few minutes.
 
-### 5. (Optional) Connect a custom domain
+### 5. Verify before publishing
+
+The template repository intentionally keeps example placeholders. Its check allows those examples
+while still validating the HTML:
+
+```bash
+node scripts/check-template.mjs --template .
+```
+
+After forking, run the published-copy check before enabling Pages. It rejects leftover example
+names, contact links, and instructions:
+
+```bash
+node scripts/check-template.mjs --published .
+```
+
+### 6. (Optional) Connect a custom domain
 
 Buy a domain ($12/year on Namecheap, Squarespace, etc). Follow [GitHub's custom domain guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
 
